@@ -25,7 +25,7 @@ identity:
     Teams building AI that augments people rather than replacing them, where
     accuracy is audited and decisions carry real cost.
   differentiators:
-    - Shipped a production AI invoice-auditing tool at CyberPower, ~200 hours/year saved
+    - Shipped a production AI invoice-auditing tool at CyberPower, ~400 hours/year saved
     - Promoted into CyberPower's first AI Specialist Intern role by pitching the project
     - Evaluates LLM output professionally, so knows where models fail
     - Publicly deployed an agentic RAG app (this one)
