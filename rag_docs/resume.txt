@@ -34,8 +34,8 @@ CyberPower Systems (USA), Inc., Shakopee, Minnesota
 AI Specialist Intern, May 2025 to August 2025
 - Proposed multiple AI automation ideas to leadership, then independently scoped, built, and
   deployed the one selected as highest impact: an AI-assisted invoice-auditing tool for
-  distributor rebate claims, projected to save a key operations employee approximately 4 hours
-  per week, or 200+ hours annually.
+  distributor rebate claims, projected to save a key operations employee approximately 8 hours
+  per week, or 400+ hours annually.
 - Translated a manual rebate-review process into structured validation logic covering invoice
   data, pricing files, rebate rules, and U.S. and Canadian claim formats; built the tool to read
   Excel and scanned PDF claims and check each claim against accumulated history, targeting
